@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Space | Social Media Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">DIGITAL SPACE</div>
+        <nav>
+            <a href="#filosofia">Filosofia</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#metodo">Método</a>
+        </nav>
+        <a href="https://wa.me/5562981435855" class="btn-nav">Contato</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>O posicionamento de alto valor que a sua marca merece no digital.</h1>
+            <p>Gestão de mídias sociais com estética impecável, relevância estratégica e foco em exclusividade. Menos ruído, mais presença.</p>
+            <a href="#servicos" class="btn-primary">Conhecer Planos</a>
+        </div>
+    </section>
+
+    <section id="filosofia" class="manifesto">
+        <div class="container">
+            <h2>Estética atemporal combinada com resultados modernos.</h2>
+            <p class="divider">✦</p>
+            <p class="manifesto-text">
+                No <em>Digital Space</em>, acreditamos que a atenção do seu cliente ideal não é conquistada com gritos, mas com elegância. Transformamos perfis comerciais em narrativas magnéticas, onde cada publicação reflete a excelência e o legado do seu negócio.
+            </p>
+        </div>
+    </section>
+
+    <section id="servicos" class="services">
+        <h2>Nossos Serviços Mensais</h2>
+        <div class="cards-container">
+            
+            <div class="card">
+                <h3>Start</h3>
+                <p class="subtitle">Básico</p>
+                <div class="price">R$ 600 - R$ 900<span>/mês</span></div>
+                <ul class="features">
+                    <li>8 posts por mês (Feed/Carrossel)</li>
+                    <li>4 sequências de Stories</li>
+                    <li>Planejamento estratégico</li>
+                    <li>Relatório simples</li>
+                </ul>
+                <button class="btn-card" onclick="enviarMensagem('Start')">Escolher Start</button>
+            </div>
+
+            <div class="card featured">
+                <div class="badge">Mais Procurado</div>
+                <h3>Growth</h3>
+                <p class="subtitle">Intermediário</p>
+                <div class="price">R$ 1.200 - R$ 1.600<span>/mês</span></div>
+                <ul class="features">
+                    <li>12 posts por mês (incluindo Reels)</li>
+                    <li>8 sequências de Stories</li>
+                    <li>Gestão básica de Direct/Comentários</li>
+                    <li>Relatório mensal de performance</li>
+                </ul>
+                <button class="btn-card" onclick="enviarMensagem('Growth')">Escolher Growth</button>
+            </div>
+
+            <div class="card">
+                <h3>Premium</h3>
+                <p class="subtitle">Completo</p>
+                <div class="price">R$ 2.000+<span>/mês</span></div>
+                <ul class="features">
+                    <li>16 posts por mês + Stories frequentes</li>
+                    <li>Estratégia de tráfego pago (alinhamento)</li>
+                    <li>Suporte prioritário via WhatsApp</li>
+                    <li>Relatório detalhado de ROI</li>
+                </ul>
+                <button class="btn-card" onclick="enviarMensagem('Premium')">Escolher Premium</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>Digital Space © 2026. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

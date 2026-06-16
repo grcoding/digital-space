@@ -1,0 +1,301 @@
+/* Definição de Cores e Fontes (Estética Old Money) */
+:root {
+    --bg-pastel: #FDF6F6; /* Rosa pastel bem suave de fundo */
+    --card-bg: #FFFFFF;
+    --text-dark: #2C2525; /* Marrom/grafite muito escuro (mais suave que preto puro) */
+    --text-muted: #6E6565;
+    --silver-linear: linear-gradient(135deg, #E0E0E0 0%, #F5F5F5 25%, #B8B8B8 50%, #F5F5F5 75%, #E0E0E0 100%);
+    --silver-solid: #C0C0C0;
+    --font-title: 'Cinzel', serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-pastel);
+    color: var(--text-dark);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+    background-color: rgba(253, 246, 246, 0.9);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(192, 192, 192, 0.2);
+}
+
+.logo {
+    font-family: var(--font-title);
+    font-weight: 600;
+    letter-spacing: 3px;
+    font-size: 1.2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    margin: 0 20px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--silver-solid);
+}
+
+.btn-nav {
+    text-decoration: none;
+    color: var(--text-dark);
+    border: 1px solid var(--silver-solid);
+    padding: 8px 20px;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+}
+
+.btn-nav:hover {
+    background: var(--silver-linear);
+}
+
+/* Hero Section */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    padding-top: 100px;
+    background: radial-gradient(circle, rgba(255,255,255,0.6) 0%, rgba(253,246,246,1) 100%);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-family: var(--font-title);
+    font-size: 3rem;
+    font-weight: 400;
+    margin-bottom: 25px;
+    line-height: 1.3;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.btn-primary {
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    background: #2C2525; /* Botão escuro para contraste elegante */
+    padding: 15px 40px;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s;
+    border: 1px solid transparent;
+}
+
+.btn-primary:hover {
+    background: transparent;
+    color: var(--text-dark);
+    border: 1px solid var(--text-dark);
+}
+
+/* Manifesto / Filosofia */
+.manifesto {
+    padding: 100px 10%;
+    text-align: center;
+    background-color: #fff;
+}
+
+.manifesto h2 {
+    font-family: var(--font-title);
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.divider {
+    color: var(--silver-solid);
+    margin: 20px 0;
+    font-size: 1.2rem;
+}
+
+.manifesto-text {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    font-weight: 300;
+}
+
+/* Seção de Serviços e Cards */
+.services {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.services h2 {
+    font-family: var(--font-title);
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin-bottom: 50px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: var(--card-bg);
+    border: 1px solid rgba(192, 192, 192, 0.3);
+    padding: 40px 30px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+/* Efeito Prata Metálico no card em Destaque (Growth) */
+.card.featured {
+    border: 2px solid transparent;
+    border-image: var(--silver-linear) 1;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+.badge {
+    position: absolute;
+    top: -12px;
+    background: var(--silver-linear);
+    color: var(--text-dark);
+    padding: 3px 15px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.card h3 {
+    font-family: var(--font-title);
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.card .subtitle {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.card .price {
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(192, 192, 192, 0.3);
+    width: 100%;
+    padding-bottom: 20px;
+}
+
+.card .price span {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.features {
+    list-style: none;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 35px;
+    flex-grow: 1;
+}
+
+.features li {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.features li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: var(--silver-solid);
+}
+
+.btn-card {
+    width: 100%;
+    background: transparent;
+    border: 1px solid var(--text-dark);
+    color: var(--text-dark);
+    padding: 12px 0;
+    font-family: var(--font-body);
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.card.featured .btn-card {
+    background: #2C2525;
+    color: #fff;
+    border: none;
+}
+
+.btn-card:hover {
+    background: var(--silver-linear);
+    color: var(--text-dark);
+    border-color: transparent;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    border-top: 1px solid rgba(192, 192, 192, 0.2);
+    background: #fff;
+}
+
+/* Responsividade Básica (Mobile) */
+@media (max-width: 768px) {
+    header { padding: 20px 5%; }
+    nav { display: none; } /* Em produção, você faria um menu hambúrguer aqui */
+    .hero h1 { font-size: 2rem; }
+    .cards-container { flex-direction: column; align-items: center; }
+}
